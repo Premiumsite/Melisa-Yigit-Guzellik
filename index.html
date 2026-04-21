@@ -1,0 +1,1617 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Melisa Yiğit Güzellik Salonu | Sancaktepe Premium Güzellik Merkezi</title>
+  <meta name="description" content="Melisa Yiğit Güzellik Salonu için ultra premium, dönüşüm odaklı güzellik salonu sitesi. Lazer epilasyon, hydrafacial, cilt bakımı, kirpik lifting, kaş tasarımı, manikür ve pedikür hizmetleri." />
+  <meta name="theme-color" content="#07010f" />
+  <meta property="og:title" content="Melisa Yiğit Güzellik Salonu" />
+  <meta property="og:description" content="Sancaktepe'de premium dokunuşlarla güzellik ve bakım deneyimi." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #06010d;
+      --bg-soft: #0d0718;
+      --panel: rgba(24, 12, 38, 0.62);
+      --panel-strong: rgba(32, 14, 49, 0.82);
+      --text: #f7eefb;
+      --muted: #c7b3d5;
+      --line: rgba(255, 150, 231, 0.16);
+      --pink: #ff5ed3;
+      --pink-2: #ff87e5;
+      --violet: #892bff;
+      --glow: 0 0 30px rgba(255, 94, 211, 0.24), 0 0 80px rgba(137, 43, 255, 0.14);
+      --radius-xl: 28px;
+      --radius-lg: 22px;
+      --radius-md: 18px;
+      --shadow: 0 20px 60px rgba(0,0,0,.45);
+      --container: 1280px;
+      --nav-h: 86px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 15% 15%, rgba(255,94,211,.20), transparent 26%),
+        radial-gradient(circle at 84% 14%, rgba(137,43,255,.18), transparent 28%),
+        radial-gradient(circle at 75% 72%, rgba(255,94,211,.16), transparent 26%),
+        linear-gradient(180deg, #040009 0%, #080111 35%, #05000a 100%);
+      overflow-x: hidden;
+    }
+
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: -3;
+    }
+
+    body::before {
+      background:
+        linear-gradient(115deg, transparent 0 18%, rgba(255,255,255,.03) 18.3%, transparent 18.7%),
+        linear-gradient(305deg, transparent 0 66%, rgba(255,255,255,.03) 66.2%, transparent 66.5%);
+      opacity: .35;
+      mix-blend-mode: screen;
+    }
+
+    body::after {
+      background: repeating-linear-gradient(90deg, rgba(255,255,255,.015) 0 1px, transparent 1px 90px);
+      opacity: .12;
+    }
+
+    .container { width: min(calc(100% - 32px), var(--container)); margin: 0 auto; }
+
+    .ambient,
+    .ambient::before,
+    .ambient::after {
+      position: fixed;
+      inset: auto;
+      pointer-events: none;
+      z-index: -1;
+      filter: blur(12px);
+    }
+
+    .ambient {
+      width: 36vw;
+      height: 36vw;
+      left: -8vw;
+      top: 18vh;
+      background: radial-gradient(circle, rgba(255,94,211,.22), transparent 58%);
+      animation: floatGlow 11s ease-in-out infinite;
+    }
+
+    .ambient::before,
+    .ambient::after {
+      content: "";
+      border-radius: 50%;
+    }
+
+    .ambient::before {
+      width: 28vw;
+      height: 28vw;
+      right: -74vw;
+      top: -4vh;
+      background: radial-gradient(circle, rgba(127, 74, 255, .22), transparent 62%);
+      animation: floatGlow 15s ease-in-out infinite reverse;
+    }
+
+    .ambient::after {
+      width: 24vw;
+      height: 24vw;
+      right: -56vw;
+      top: 52vh;
+      background: radial-gradient(circle, rgba(255,94,211,.12), transparent 65%);
+      animation: floatGlow 13s ease-in-out infinite;
+    }
+
+    @keyframes floatGlow {
+      0%, 100% { transform: translate3d(0,0,0) scale(1); }
+      50% { transform: translate3d(2vw,-2vh,0) scale(1.08); }
+    }
+
+    .stars,
+    .lightning {
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .shooting-star {
+      position: absolute;
+      width: 220px;
+      height: 2px;
+      background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,148,231,1), rgba(255,255,255,0));
+      box-shadow: 0 0 18px rgba(255,102,214,.9), 0 0 44px rgba(152,75,255,.55);
+      border-radius: 999px;
+      opacity: 0;
+      transform: rotate(-35deg);
+      animation: meteor 7s linear infinite;
+    }
+
+    .shooting-star::before {
+      content: "";
+      position: absolute;
+      right: 24px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #ffd4ff;
+      box-shadow: 0 0 20px #fff, 0 0 36px rgba(255,94,211,.9);
+    }
+
+    @keyframes meteor {
+      0% { opacity: 0; transform: translate3d(-10vw,-10vh,0) rotate(-35deg) scaleX(.6); }
+      8% { opacity: 1; }
+      35% { opacity: 1; }
+      100% { opacity: 0; transform: translate3d(120vw,70vh,0) rotate(-35deg) scaleX(1); }
+    }
+
+    .bolt {
+      position: absolute;
+      width: 180px;
+      height: 180px;
+      opacity: 0;
+      filter: drop-shadow(0 0 10px rgba(255,94,211,.8)) drop-shadow(0 0 22px rgba(137,43,255,.6));
+      animation: flash 9s infinite;
+    }
+
+    .bolt svg { width: 100%; height: 100%; }
+    .bolt path { fill: none; stroke: url(#grad); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+
+    @keyframes flash {
+      0%, 74%, 100% { opacity: 0; transform: scale(.9) rotate(0deg); }
+      75% { opacity: .95; }
+      77% { opacity: .28; }
+      79% { opacity: .88; }
+      82% { opacity: 0; transform: scale(1.04) rotate(3deg); }
+    }
+
+    .premium-line {
+      position: absolute;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(255,108,220,.85), transparent);
+      box-shadow: 0 0 18px rgba(255,108,220,.55);
+      transform: rotate(var(--rot));
+      opacity: .75;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      transition: transform .4s ease, background .4s ease, border-color .4s ease;
+      backdrop-filter: blur(18px);
+      background: rgba(6, 1, 13, .34);
+      border-bottom: 1px solid rgba(255,255,255,.06);
+    }
+
+    header.scrolled {
+      background: rgba(8, 2, 18, .72);
+      border-bottom-color: rgba(255,148,231,.13);
+      box-shadow: 0 18px 50px rgba(0,0,0,.26);
+    }
+
+    header.hide { transform: translateY(-100%); }
+
+    .nav {
+      min-height: var(--nav-h);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      text-decoration: none;
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      flex-shrink: 0;
+    }
+
+    .brand strong {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2rem, 2.8vw, 3.2rem);
+      letter-spacing: -.03em;
+      line-height: .9;
+    }
+
+    .brand span {
+      font-size: .82rem;
+      letter-spacing: .36em;
+      text-transform: uppercase;
+      color: #ead6f4;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .nav-links a {
+      color: #f4e7fb;
+      text-decoration: none;
+      font-size: .95rem;
+      font-weight: 600;
+      letter-spacing: .03em;
+      position: relative;
+      opacity: .88;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -10px;
+      width: 100%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--pink), transparent);
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform .3s ease;
+      box-shadow: 0 0 16px rgba(255,94,211,.55);
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after { transform: scaleX(1); }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-shrink: 0;
+    }
+
+    .btn,
+    .icon-btn,
+    .floating-btn,
+    .menu-btn {
+      border: 1px solid rgba(255,120,226,.28);
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      color: white;
+      text-decoration: none;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease, background .28s ease;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.08), 0 14px 30px rgba(0,0,0,.22);
+    }
+
+    .btn:hover,
+    .icon-btn:hover,
+    .floating-btn:hover,
+    .menu-btn:hover {
+      transform: translateY(-2px);
+      border-color: rgba(255,132,229,.52);
+      box-shadow: 0 0 0 1px rgba(255,132,229,.15), 0 14px 36px rgba(255,94,211,.18), 0 18px 44px rgba(0,0,0,.28);
+    }
+
+    .btn.primary {
+      padding: 16px 24px;
+      background: linear-gradient(135deg, rgba(255,94,211,.3), rgba(121,48,255,.18));
+    }
+
+    .btn.secondary { padding: 16px 24px; }
+    .icon-btn { padding: 14px 20px; font-weight: 700; }
+    .menu-btn { display: none; width: 52px; height: 52px; }
+
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-top: calc(var(--nav-h) + 34px);
+      overflow: clip;
+      isolation: isolate;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 38px;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--pink-2);
+      letter-spacing: .16em;
+      font-weight: 700;
+      font-size: .92rem;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 54px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--pink-2));
+      box-shadow: 0 0 18px rgba(255,94,211,.5);
+    }
+
+    h1 {
+      margin: 0;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(3.8rem, 7vw, 7rem);
+      line-height: .92;
+      letter-spacing: -.05em;
+      max-width: 780px;
+      text-wrap: balance;
+    }
+
+    .gradient-text {
+      color: transparent;
+      background: linear-gradient(90deg, #fff2fc 0%, #ff93e8 42%, #dba2ff 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      text-shadow: 0 0 22px rgba(255,117,223,.12);
+    }
+
+    .hero-copy p {
+      margin: 28px 0 0;
+      max-width: 640px;
+      color: var(--muted);
+      line-height: 1.95;
+      font-size: 1.08rem;
+    }
+
+    .hero-divider {
+      width: min(420px, 90%);
+      height: 1px;
+      margin: 26px 0 0;
+      background: linear-gradient(90deg, rgba(255,94,211,.75), rgba(255,94,211,.2), transparent);
+      box-shadow: 0 0 18px rgba(255,94,211,.3);
+      position: relative;
+    }
+
+    .hero-divider::after {
+      content: "✦";
+      position: absolute;
+      right: -2px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: .85rem;
+      color: #ffb0ef;
+      text-shadow: 0 0 16px rgba(255,94,211,.7);
+    }
+
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 34px;
+    }
+
+    .hero-image-wrap {
+      position: relative;
+      min-height: 680px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transform: translateY(12px);
+    }
+
+    .image-glow {
+      position: absolute;
+      inset: 8% 10% 8% 12%;
+      background: radial-gradient(circle at 50% 45%, rgba(255,106,219,.35), transparent 44%), radial-gradient(circle at 75% 15%, rgba(125,74,255,.2), transparent 28%);
+      filter: blur(10px);
+      animation: pulseGlow 6s ease-in-out infinite;
+    }
+
+    @keyframes pulseGlow {
+      0%,100% { opacity: .9; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.06); }
+    }
+
+    .portrait-card {
+      position: relative;
+      width: min(610px, 100%);
+      aspect-ratio: 0.9 / 1.05;
+      border-radius: 40px;
+      overflow: hidden;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.01)),
+        linear-gradient(135deg, rgba(255,94,211,.16), rgba(115,32,255,.08));
+      border: 1px solid rgba(255,255,255,.09);
+      box-shadow: var(--shadow), inset 0 1px 0 rgba(255,255,255,.12), 0 0 90px rgba(255,94,211,.12);
+      transform-style: preserve-3d;
+      will-change: transform;
+    }
+
+    .portrait-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(7,1,15,.02), rgba(7,1,15,.22) 70%, rgba(7,1,15,.48));
+      z-index: 2;
+    }
+
+    .portrait-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transform: scale(1.03);
+      filter: saturate(1.08) contrast(1.05);
+    }
+
+    .hero-rating {
+      position: absolute;
+      right: -18px;
+      bottom: 50px;
+      width: 220px;
+      padding: 22px 20px;
+      border-radius: 28px;
+      background: rgba(48, 22, 56, .64);
+      border: 1px solid rgba(255,255,255,.08);
+      backdrop-filter: blur(20px);
+      box-shadow: 0 20px 50px rgba(0,0,0,.26), 0 0 30px rgba(255,94,211,.12);
+      z-index: 4;
+    }
+
+    .hero-rating .score {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 3rem;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .hero-rating small { color: #cfaed8; font-size: .95rem; }
+    .avatars { display: flex; align-items: center; margin-top: 14px; }
+    .avatars span {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 2px solid rgba(22,8,34,.85);
+      display: inline-flex;
+      margin-left: -8px;
+      background: linear-gradient(135deg, #ffd4ef, #a25eff);
+      box-shadow: 0 8px 18px rgba(0,0,0,.2);
+    }
+
+    .hero-bottom {
+      margin-top: 34px;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .glass-card {
+      padding: 22px 22px;
+      border-radius: 24px;
+      background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.025));
+      border: 1px solid rgba(255,255,255,.07);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.08), 0 14px 40px rgba(0,0,0,.18);
+      backdrop-filter: blur(18px);
+      transition: transform .32s ease, border-color .32s ease, box-shadow .32s ease;
+    }
+
+    .glass-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(255,133,229,.26);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.1), 0 16px 42px rgba(0,0,0,.24), 0 0 24px rgba(255,94,211,.08);
+    }
+
+    .mini-title {
+      color: #ff95e8;
+      text-transform: uppercase;
+      letter-spacing: .14em;
+      font-size: .82rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .hero-bottom strong,
+    .contact-card strong,
+    .price-card strong {
+      display: block;
+      font-size: 1.16rem;
+      margin-bottom: 5px;
+    }
+
+    .hero-bottom p,
+    .contact-card p,
+    .price-card p,
+    .service-card p,
+    .review-card p,
+    .faq-item p,
+    .about-copy p,
+    .section-intro p,
+    .footer-copy p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.75;
+    }
+
+    main { position: relative; z-index: 1; }
+    section { padding: 110px 0; position: relative; }
+
+    .section-tag {
+      color: #ff9cea;
+      text-transform: uppercase;
+      letter-spacing: .18em;
+      font-weight: 800;
+      font-size: .82rem;
+      margin-bottom: 18px;
+      display: inline-block;
+    }
+
+    .section-intro {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap: 26px;
+      align-items: end;
+      margin-bottom: 36px;
+    }
+
+    h2 {
+      margin: 0;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.5rem, 4.2vw, 4.6rem);
+      line-height: .95;
+      letter-spacing: -.04em;
+    }
+
+    .premium-divider {
+      width: 100%;
+      height: 1px;
+      margin-top: 28px;
+      background: linear-gradient(90deg, transparent, rgba(255,103,219,.78), rgba(255,103,219,.18), transparent);
+      box-shadow: 0 0 18px rgba(255,94,211,.18);
+      position: relative;
+    }
+
+    .premium-divider::before,
+    .premium-divider::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      width: 10px;
+      height: 10px;
+      background: radial-gradient(circle, #ffb0ef 0%, rgba(255,176,239,.18) 70%, transparent 72%);
+      border-radius: 50%;
+      transform: translateY(-50%);
+      box-shadow: 0 0 18px rgba(255,94,211,.4);
+    }
+
+    .premium-divider::before { left: 25%; }
+    .premium-divider::after { right: 22%; }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: .98fr 1.02fr;
+      gap: 26px;
+      align-items: stretch;
+    }
+
+    .about-visual {
+      position: relative;
+      overflow: hidden;
+      border-radius: 34px;
+      min-height: 620px;
+      border: 1px solid rgba(255,255,255,.08);
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.015)),
+        url('https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+      box-shadow: var(--shadow);
+    }
+
+    .about-visual::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(5,1,10,.1), rgba(5,1,10,.54));
+    }
+
+    .about-badge {
+      position: absolute;
+      left: 26px;
+      bottom: 26px;
+      z-index: 2;
+      padding: 18px 20px;
+      min-width: 220px;
+      border-radius: 24px;
+      background: rgba(24, 10, 32, .68);
+      border: 1px solid rgba(255,255,255,.08);
+      backdrop-filter: blur(18px);
+    }
+
+    .about-copy {
+      display: grid;
+      gap: 18px;
+    }
+
+    .feature-grid,
+    .service-grid,
+    .gallery-grid,
+    .reviews-grid,
+    .pricing-grid,
+    .contact-grid,
+    .faq-grid,
+    .stats-grid {
+      display: grid;
+      gap: 18px;
+    }
+
+    .feature-grid { grid-template-columns: repeat(2, 1fr); }
+    .service-grid { grid-template-columns: repeat(3, 1fr); }
+    .gallery-grid { grid-template-columns: repeat(4, 1fr); }
+    .reviews-grid { grid-template-columns: repeat(3, 1fr); }
+    .pricing-grid { grid-template-columns: repeat(3, 1fr); }
+    .contact-grid { grid-template-columns: 1fr .95fr; align-items: stretch; }
+    .faq-grid { grid-template-columns: repeat(2, 1fr); }
+    .stats-grid { grid-template-columns: repeat(4, 1fr); }
+
+    .feature-card,
+    .service-card,
+    .review-card,
+    .price-card,
+    .faq-item,
+    .stat-card,
+    .contact-card,
+    .cta-panel,
+    .gallery-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 28px;
+      background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02));
+      border: 1px solid rgba(255,255,255,.07);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.08), 0 16px 40px rgba(0,0,0,.18);
+      backdrop-filter: blur(20px);
+      transition: transform .32s ease, box-shadow .32s ease, border-color .32s ease;
+    }
+
+    .feature-card:hover,
+    .service-card:hover,
+    .review-card:hover,
+    .price-card:hover,
+    .faq-item:hover,
+    .stat-card:hover,
+    .contact-card:hover,
+    .gallery-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(255,133,229,.24);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.1), 0 22px 46px rgba(0,0,0,.25), 0 0 24px rgba(255,94,211,.08);
+    }
+
+    .feature-card,
+    .stat-card,
+    .service-card,
+    .review-card,
+    .price-card,
+    .faq-item,
+    .contact-card,
+    .cta-panel { padding: 28px; }
+
+    .icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 18px;
+      display: inline-grid;
+      place-items: center;
+      margin-bottom: 18px;
+      background: linear-gradient(135deg, rgba(255,94,211,.2), rgba(137,43,255,.16));
+      border: 1px solid rgba(255,255,255,.08);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.08), 0 10px 22px rgba(0,0,0,.16);
+    }
+
+    .icon svg { width: 26px; height: 26px; stroke: #ff9eea; fill: none; stroke-width: 1.7; }
+
+    .service-card h3,
+    .review-card h3,
+    .price-card h3,
+    .faq-item h3,
+    .contact-card h3,
+    .feature-card h3,
+    .cta-panel h3 {
+      margin: 0 0 10px;
+      font-size: 1.28rem;
+    }
+
+    .service-chip-wrap,
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .chip,
+    .tag {
+      padding: 9px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.08);
+      background: rgba(255,255,255,.04);
+      color: #f8e8fb;
+      font-size: .85rem;
+      font-weight: 600;
+    }
+
+    .gallery-card {
+      aspect-ratio: .84/1;
+      padding: 0;
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform .7s ease;
+      filter: saturate(1.06) contrast(1.02);
+    }
+
+    .gallery-card:hover img { transform: scale(1.08); }
+
+    .gallery-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(10,2,16,.05), rgba(10,2,16,.62));
+    }
+
+    .gallery-label {
+      position: absolute;
+      left: 18px;
+      bottom: 18px;
+      z-index: 2;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: rgba(19,8,28,.5);
+      border: 1px solid rgba(255,255,255,.08);
+      font-size: .84rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .review-top,
+    .price-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .stars-line {
+      display: flex;
+      gap: 4px;
+      color: #ff96e8;
+      text-shadow: 0 0 14px rgba(255,94,211,.3);
+    }
+
+    .price-value {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 3rem;
+      line-height: 1;
+      margin: 10px 0 6px;
+    }
+
+    .map-wrap {
+      min-height: 100%;
+      border-radius: 34px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,.08);
+      box-shadow: var(--shadow);
+      background: #150a22;
+    }
+
+    .map-wrap iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 560px;
+      border: 0;
+      filter: saturate(.75) contrast(1.02) hue-rotate(-14deg);
+    }
+
+    .cta-panel {
+      padding: 42px;
+      background:
+        radial-gradient(circle at 18% 24%, rgba(255,94,211,.18), transparent 24%),
+        radial-gradient(circle at 90% 14%, rgba(137,43,255,.14), transparent 24%),
+        linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+    }
+
+    .cta-panel h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.4rem, 4vw, 4rem);
+      line-height: .96;
+      letter-spacing: -.04em;
+      margin-bottom: 10px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 26px;
+    }
+
+    .faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-weight: 700;
+      font-size: 1.06rem;
+    }
+
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item p { margin-top: 16px; }
+
+    .footer {
+      padding: 38px 0 46px;
+      border-top: 1px solid rgba(255,255,255,.06);
+      background: rgba(7, 2, 12, .56);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr .9fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    .footer a { color: #f5dffd; text-decoration: none; }
+    .footer-copy { max-width: 480px; }
+
+    .socials {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+
+    .socials a,
+    .footer-badge {
+      padding: 10px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.08);
+      background: rgba(255,255,255,.04);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .floating-actions {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      z-index: 45;
+    }
+
+    .floating-btn {
+      width: 62px;
+      height: 62px;
+      background: linear-gradient(135deg, rgba(255,94,211,.32), rgba(137,43,255,.2));
+      backdrop-filter: blur(18px);
+    }
+
+    .floating-btn svg { width: 24px; height: 24px; stroke: white; fill: none; stroke-width: 1.8; }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(26px) scale(.98);
+      transition: opacity .85s ease, transform .85s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    .delay-1 { transition-delay: .08s; }
+    .delay-2 { transition-delay: .16s; }
+    .delay-3 { transition-delay: .24s; }
+    .delay-4 { transition-delay: .32s; }
+    .delay-5 { transition-delay: .40s; }
+
+    .progress-wrap {
+      position: fixed;
+      inset: 0 auto auto 0;
+      width: 100%;
+      height: 3px;
+      z-index: 80;
+      background: rgba(255,255,255,.03);
+    }
+
+    .progress-bar {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(90deg, #ff63d4, #a15cff, #ff9de8);
+      box-shadow: 0 0 16px rgba(255,94,211,.6);
+    }
+
+    @media (max-width: 1200px) {
+      .hero-grid,
+      .section-intro,
+      .about-grid,
+      .contact-grid,
+      .footer-grid { grid-template-columns: 1fr; }
+      .hero-image-wrap { min-height: 560px; }
+      .hero-bottom { grid-template-columns: repeat(2, 1fr); }
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+      .service-grid,
+      .reviews-grid,
+      .pricing-grid,
+      .stats-grid,
+      .faq-grid,
+      .feature-grid { grid-template-columns: repeat(2, 1fr); }
+      .nav-links { display: none; }
+      .menu-btn { display: inline-flex; }
+    }
+
+    @media (max-width: 820px) {
+      :root { --nav-h: 76px; }
+      section { padding: 88px 0; }
+      h1 { font-size: clamp(3rem, 13vw, 4.8rem); }
+      h2 { font-size: clamp(2.3rem, 9vw, 3.5rem); }
+      .hero { min-height: auto; padding-bottom: 44px; }
+      .hero-grid { gap: 22px; }
+      .hero-copy p { font-size: 1rem; line-height: 1.82; }
+      .hero-image-wrap { min-height: 420px; transform: none; }
+      .portrait-card { aspect-ratio: .88/1.06; border-radius: 30px; }
+      .hero-rating { width: 190px; right: 4px; bottom: 14px; padding: 18px; }
+      .hero-bottom,
+      .feature-grid,
+      .service-grid,
+      .gallery-grid,
+      .reviews-grid,
+      .pricing-grid,
+      .stats-grid,
+      .faq-grid { grid-template-columns: 1fr; }
+      .about-visual { min-height: 420px; }
+      .cta-panel { padding: 28px; }
+      .nav-actions .icon-btn { display: none; }
+      .btn, .icon-btn { width: 100%; justify-content: center; }
+      .cta-group, .cta-row { flex-direction: column; }
+      .floating-btn { width: 58px; height: 58px; }
+      .map-wrap iframe { min-height: 420px; }
+      .nav.mobile-open .nav-links {
+        position: absolute;
+        top: calc(var(--nav-h) - 6px);
+        left: 0;
+        right: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        padding: 14px;
+        background: rgba(10,3,19,.92);
+        border: 1px solid rgba(255,255,255,.08);
+        border-radius: 22px;
+        backdrop-filter: blur(18px);
+      }
+      .nav.mobile-open .nav-links li { width: 100%; }
+      .nav.mobile-open .nav-links a {
+        display: block;
+        padding: 14px 10px;
+        border-bottom: 1px solid rgba(255,255,255,.05);
+      }
+      .nav.mobile-open .nav-links li:last-child a { border-bottom: 0; }
+      .premium-line,
+      .bolt:nth-child(n+3),
+      .shooting-star:nth-child(n+4) { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+  <div class="ambient"></div>
+
+  <div class="stars" aria-hidden="true">
+    <span class="shooting-star" style="top: 12%; left: -12%; animation-delay: 0s;"></span>
+    <span class="shooting-star" style="top: 34%; left: -18%; animation-delay: 1.8s; animation-duration: 8.2s;"></span>
+    <span class="shooting-star" style="top: 62%; left: -10%; animation-delay: 3.4s; animation-duration: 7.2s;"></span>
+    <span class="shooting-star" style="top: 78%; left: -20%; animation-delay: 5.2s; animation-duration: 8.6s;"></span>
+  </div>
+
+  <div class="lightning" aria-hidden="true">
+    <div class="premium-line" style="width: 260px; top: 18%; left: -2%; --rot: -40deg"></div>
+    <div class="premium-line" style="width: 360px; top: 82%; left: -3%; --rot: 28deg"></div>
+    <div class="premium-line" style="width: 320px; top: 25%; right: -6%; --rot: 46deg"></div>
+    <div class="premium-line" style="width: 290px; top: 66%; right: -7%; --rot: -48deg"></div>
+
+    <div class="bolt" style="top: 12%; left: 8%; animation-delay: .4s;">
+      <svg viewBox="0 0 100 100"><defs><linearGradient id="grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ff94e9"/><stop offset="100%" stop-color="#8b42ff"/></linearGradient></defs><path d="M45 10 L58 30 L49 30 L63 53 L55 53 L73 88"/><path d="M44 11 L32 28 L40 29 L26 50 L35 50 L17 86" opacity=".45"/></svg>
+    </div>
+    <div class="bolt" style="top: 20%; right: 9%; width: 220px; height: 220px; animation-delay: 2.8s;">
+      <svg viewBox="0 0 100 100"><defs><linearGradient id="grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ff94e9"/><stop offset="100%" stop-color="#8b42ff"/></linearGradient></defs><path d="M68 8 L52 31 L61 31 L45 53 L54 53 L36 89"/><path d="M66 10 L80 28 L72 29 L85 51 L77 52 L92 84" opacity=".42"/></svg>
+    </div>
+    <div class="bolt" style="bottom: 7%; left: 10%; width: 180px; height: 180px; animation-delay: 5s;">
+      <svg viewBox="0 0 100 100"><defs><linearGradient id="grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ff94e9"/><stop offset="100%" stop-color="#8b42ff"/></linearGradient></defs><path d="M42 10 L58 28 L49 29 L65 51 L56 51 L72 86"/><path d="M43 11 L28 29 L35 30 L21 50 L30 50 L13 84" opacity=".42"/></svg>
+    </div>
+  </div>
+
+  <header id="siteHeader">
+    <div class="container nav" id="navWrap">
+      <a href="#anasayfa" class="brand">
+        <strong>Melisa</strong>
+        <span>Yiğit Güzellik</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#anasayfa" class="active">Ana Sayfa</a></li>
+        <li><a href="#hakkimizda">Hakkımızda</a></li>
+        <li><a href="#hizmetler">Hizmetler</a></li>
+        <li><a href="#galeri">Galeri</a></li>
+        <li><a href="#fiyatlar">Fiyat Listesi</a></li>
+        <li><a href="#yorumlar">Yorumlar</a></li>
+        <li><a href="#iletisim">İletişim</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a class="icon-btn" href="https://wa.me/905521708066?text=Merhaba%20Melisa%20Yi%C4%9Fit%20G%C3%BCzellik%20Salonu%20i%C3%A7in%20randevu%20almak%20istiyorum" target="_blank" rel="noopener">Randevu Al</a>
+        <a class="icon-btn" href="tel:+905521708066">0552 170 80 66</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Menüyü Aç">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="anasayfa">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy reveal visible">
+            <div class="eyebrow">Sancaktepe Güzellik ve Bakım Deneyimi</div>
+            <h1>Güzelliğine <span class="gradient-text">ışıltı</span> katan<br>premium dokunuş</h1>
+            <div class="hero-divider"></div>
+            <p>Melisa Yiğit Güzellik Salonu günlük bakımda da özel gün hazırlığında da kendini iyi hissetmek isteyen kadınlara modern teknikler, profesyonel uygulamalar ve zarif bir salon deneyimi sunar. Kaş tasarımından hydrafacial'a, lazer epilasyondan cilt bakımına kadar her detay özenle planlanır.</p>
+            <div class="cta-group">
+              <a class="btn primary" href="https://wa.me/905521708066?text=Merhaba%20Melisa%20Yi%C4%9Fit%20G%C3%BCzellik%20Salonu%20i%C3%A7in%20randevu%20olu%C5%9Fturmak%20istiyorum" target="_blank" rel="noopener">
+                <span>Hemen Randevu Al</span>
+              </a>
+              <a class="btn secondary" href="https://www.instagram.com/melisayigitguzelliksalonu/" target="_blank" rel="noopener">
+                <span>Instagram'a Göz At</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-image-wrap reveal delay-1 visible" id="heroParallax">
+            <div class="image-glow"></div>
+            <div class="portrait-card" id="portraitCard">
+              <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1300&q=80" alt="Premium güzellik salonu konsept görseli">
+            </div>
+            <div class="hero-rating glass-card">
+              <div class="score">★ 4,6</div>
+              <small>27 yorum</small>
+              <div class="avatars" aria-hidden="true">
+                <span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="glass-card reveal delay-1">
+            <div class="mini-title">Çalışma Saatleri</div>
+            <strong>09:30 - 19:30</strong>
+            <p>Pazar kapalı<br>Çalışma saatleri farklı olabilir</p>
+          </div>
+          <div class="glass-card reveal delay-2">
+            <div class="mini-title">Uzman Dokunuş</div>
+            <strong>Bakımlı ve Zarif Sonuç</strong>
+            <p>Kaş kirpik cilt ve bakım uygulamalarında profesyonel hizmet</p>
+          </div>
+          <div class="glass-card reveal delay-3">
+            <div class="mini-title">Premium Hizmet</div>
+            <strong>Modern Teknikler</strong>
+            <p>Hydrafacial lazer epilasyon ve yenilikçi bakım çözümleri</p>
+          </div>
+          <div class="glass-card reveal delay-4">
+            <div class="mini-title">Merkezi Konum</div>
+            <strong>Sancaktepe İstanbul</strong>
+            <p>Abdurrahmangazi Mah. Atayolu Cd, İnce Sk. No:1 D:1</p>
+          </div>
+          <div class="glass-card reveal delay-5">
+            <div class="mini-title">Bizi Takip Edin</div>
+            <strong>@melisayigitguzelliksalonu</strong>
+            <p>Yeni çalışmalar kampanyalar ve salon atmosferi için Instagram</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="hakkimizda">
+      <div class="container">
+        <div class="section-intro reveal">
+          <div>
+            <span class="section-tag">Hakkımızda</span>
+            <h2>Bakımın her adımında <span class="gradient-text">sofistike</span> bir deneyim</h2>
+          </div>
+          <div>
+            <p>Melisa Yiğit Güzellik Salonu kaş ve kirpik uygulamalarından cilt bakımına, kişisel bakım hizmetlerinden bölgesel incelme desteklerine kadar tek noktada konforlu ve güven veren bir deneyim sunar. Amaç sadece işlem yapmak değil, her misafirin aynadan daha iyi hislerle ayrılmasını sağlamaktır.</p>
+            <div class="premium-divider"></div>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-visual reveal">
+            <div class="about-badge glass-card">
+              <div class="mini-title">Premium Atmosfer</div>
+              <strong>Modern bakım ritüelleri</strong>
+              <p>Hijyen odaklı uygulama alanı ve detaycı hizmet anlayışı</p>
+            </div>
+          </div>
+
+          <div class="about-copy">
+            <div class="feature-grid">
+              <article class="feature-card reveal delay-1">
+                <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.2L20 9l-4 3.9.9 5.6L12 15.8 7.1 18.5 8 12.9 4 9l5.5-.8L12 3z"/></svg></div>
+                <h3>Özenli Uygulama</h3>
+                <p>Her hizmet yüz tipi, cilt yapısı ve kişisel beklenti dikkate alınarak planlanır.</p>
+              </article>
+              <article class="feature-card reveal delay-2">
+                <div class="icon"><svg viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/><path d="M4 4h16v16H4z"/></svg></div>
+                <h3>Hijyen ve Konfor</h3>
+                <p>Salon deneyimi yalnızca estetik değil aynı zamanda güven hissi üzerine kuruludur.</p>
+              </article>
+              <article class="feature-card reveal delay-3">
+                <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2v20"/><path d="M5 9c0 3 2.5 5 7 5s7-2 7-5-2.5-5-7-5-7 2-7 5z"/></svg></div>
+                <h3>Modern Cilt Yaklaşımı</h3>
+                <p>Hydrafacial ve profesyonel bakım uygulamaları ile ışıltılı görünüm hedeflenir.</p>
+              </article>
+              <article class="feature-card reveal delay-4">
+                <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 20l7-7"/><path d="M14 4l6 6"/><path d="M13 5l6 6"/><path d="M3 21l8-2 10-10-6-6L5 13 3 21z"/></svg></div>
+                <h3>Zarif Son Dokunuşlar</h3>
+                <p>Kaş şekillendirme, kirpik lifting ve bakım uygulamalarında doğal ama etkili görünüm ön planda tutulur.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="hizmetler">
+      <div class="container">
+        <div class="section-intro reveal">
+          <div>
+            <span class="section-tag">Hizmetler</span>
+            <h2>İhtiyacına göre seçilmiş <span class="gradient-text">premium hizmetler</span></h2>
+          </div>
+          <div>
+            <p>Salonun öne çıkan hizmetleri hem günlük bakım hem de daha uzun süreli bakım ihtiyaçları için dengeli bir içerik sunar. Her işlemde estetik görünüm kadar konfor ve profesyonel yaklaşım da ön plandadır.</p>
+            <div class="premium-divider"></div>
+          </div>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 20c2-2 4-3 8-3s6 1 8 3"/><path d="M8 9a4 4 0 1 0 8 0 4 4 0 1 0-8 0z"/></svg></div>
+            <h3>Kaş Tasarımı ve Şekillendirme</h3>
+            <p>İple kaş alımı, kaş şekillendirme ve kaş laminasyonu ile yüz hatlarını tamamlayan daha düzenli ve belirgin bir görünüm elde edilir.</p>
+            <div class="service-chip-wrap"><span class="chip">İple kaş alımı</span><span class="chip">Kaş laminasyonu</span><span class="chip">Kaş şekillendirme</span></div>
+          </article>
+
+          <article class="service-card reveal delay-1">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3c3 3 5 5.5 5 9a5 5 0 1 1-10 0c0-3.5 2-6 5-9z"/><path d="M9 14c.5 1.5 1.8 2.5 3 3"/></svg></div>
+            <h3>Cilt Bakımı ve Hydrafacial</h3>
+            <p>Cildi arındıran, nem dengesini destekleyen ve daha canlı bir görünüm hedefleyen profesyonel bakım uygulamaları.</p>
+            <div class="service-chip-wrap"><span class="chip">Cilt bakımı</span><span class="chip">Hydrafacial</span><span class="chip">Canlı görünüm</span></div>
+          </article>
+
+          <article class="service-card reveal delay-2">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M6 20l12-12"/><path d="M9 4h7l4 4v7"/><path d="M5 14l5 5"/></svg></div>
+            <h3>Epilasyon Uygulamaları</h3>
+            <p>Lazer epilasyon ve iğneli epilasyon hizmetleri ile istenmeyen tüy görünümünü azaltmaya yönelik etkili çözümler sunulur.</p>
+            <div class="service-chip-wrap"><span class="chip">Lazer epilasyon</span><span class="chip">İğneli epilasyon</span><span class="chip">Bölgesel uygulama</span></div>
+          </article>
+
+          <article class="service-card reveal delay-3">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M8 4c0 4 2 7 4 8 2-1 4-4 4-8"/><path d="M5 20c2-4 5-6 7-6s5 2 7 6"/></svg></div>
+            <h3>Kirpik Lifting</h3>
+            <p>Kirpiklere daha kalkık, daha düzenli ve dikkat çekici bir form kazandıran zarif bir uygulama.</p>
+            <div class="service-chip-wrap"><span class="chip">Doğal görünüm</span><span class="chip">Kalkık etki</span><span class="chip">Bakımlı ifade</span></div>
+          </article>
+
+          <article class="service-card reveal delay-4">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M7 4h10"/><path d="M7 8h10"/><path d="M9 12h6"/><path d="M7 16h10"/><path d="M8 20h8"/></svg></div>
+            <h3>Manikür ve Pedikür</h3>
+            <p>Eller ve ayaklar için düzenli, temiz ve estetik bir görünüm sağlayan bakım uygulamaları.</p>
+            <div class="service-chip-wrap"><span class="chip">Manikür</span><span class="chip">Pedikür</span><span class="chip">Bakımlı görünüm</span></div>
+          </article>
+
+          <article class="service-card reveal delay-5">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2c4 0 8 3 8 8 0 6-8 12-8 12S4 16 4 10c0-5 4-8 8-8z"/><path d="M9 10h6"/><path d="M12 7v6"/></svg></div>
+            <h3>Bölgesel Zayıflama</h3>
+            <p>Bakım rutininizi tamamlayan destekleyici bölgesel uygulamalar ile daha sıkı ve daha dengeli görünüm hedeflenir.</p>
+            <div class="service-chip-wrap"><span class="chip">Destekleyici bakım</span><span class="chip">Vücut odağı</span><span class="chip">Konforlu seans</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeri">
+      <div class="container">
+        <div class="section-intro reveal">
+          <div>
+            <span class="section-tag">Galeri</span>
+            <h2>Salonun dokusunu ve zarif <span class="gradient-text">atmosferini</span> keşfet</h2>
+          </div>
+          <div>
+            <p>Premium bir güzellik markası hissi oluşturan detaylar yalnızca uygulamalarda değil, mekânın havasında ve sunumunda da kendini gösterir. Buradaki görsel alanlar salon deneyiminin estetik yönünü yansıtmak için hazırlandı.</p>
+            <div class="premium-divider"></div>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card reveal"><img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=900&q=80" alt="Güzellik salonu bakım konsepti"><figcaption class="gallery-label">Cilt Ritüeli</figcaption></figure>
+          <figure class="gallery-card reveal delay-1"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=80" alt="Kaş ve kirpik uygulama konsepti"><figcaption class="gallery-label">Kaş ve Kirpik</figcaption></figure>
+          <figure class="gallery-card reveal delay-2"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=80" alt="Salon içi premium detay konsepti"><figcaption class="gallery-label">Premium Dokunuş</figcaption></figure>
+          <figure class="gallery-card reveal delay-3"><img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=900&q=80" alt="Bakımlı tırnak ve manikür konsepti"><figcaption class="gallery-label">Bakım Detayı</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="fiyatlar">
+      <div class="container">
+        <div class="section-intro reveal">
+          <div>
+            <span class="section-tag">Fiyat Listesi</span>
+            <h2>İşleme özel planlanan <span class="gradient-text">randevu süreci</span></h2>
+          </div>
+          <div>
+            <p>Net işlem içerikleri ve uygun yönlendirme için salonla doğrudan iletişime geçmeniz en doğru yöntemdir. Aşağıdaki kartlar fiyat yerine hizmet gruplarını ve karar verme kolaylığını öne çıkarır.</p>
+            <div class="premium-divider"></div>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card reveal">
+            <div class="price-top"><h3>Kaş ve Kirpik</h3><span class="tag">Hızlı Randevu</span></div>
+            <div class="price-value">01</div>
+            <p>Kaş laminasyonu, iğle kaş alımı ve kirpik lifting hizmetleri için size uygun randevu oluşturulur.</p>
+            <div class="tags"><span class="tag">Kaş tasarımı</span><span class="tag">Kirpik lifting</span></div>
+          </article>
+
+          <article class="price-card reveal delay-1">
+            <div class="price-top"><h3>Cilt Bakımı</h3><span class="tag">Detaylı Bilgi</span></div>
+            <div class="price-value">02</div>
+            <p>Hydrafacial ve profesyonel bakım içerikleri cilt yapınıza göre değerlendirilerek yönlendirilir.</p>
+            <div class="tags"><span class="tag">Hydrafacial</span><span class="tag">Cilt analizi</span></div>
+          </article>
+
+          <article class="price-card reveal delay-2">
+            <div class="price-top"><h3>Epilasyon ve Bakım</h3><span class="tag">Kişiye Özel</span></div>
+            <div class="price-value">03</div>
+            <p>Lazer epilasyon, iğneli epilasyon ve bölgesel zayıflama uygulamaları için doğrudan bilgi alın.</p>
+            <div class="tags"><span class="tag">Lazer</span><span class="tag">İğneli epilasyon</span><span class="tag">Bölgesel bakım</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="yorumlar">
+      <div class="container">
+        <div class="section-intro reveal">
+          <div>
+            <span class="section-tag">Yorumlar</span>
+            <h2>Misafir deneyiminden gelen <span class="gradient-text">güven hissi</span></h2>
+          </div>
+          <div>
+            <p>Google puanı 4,6 olan salonun dijital algısını güçlendirmek için yorum bölümü premium bir sunumla öne çıkarıldı. Bu alan marka güvenini ilk bakışta hissettirecek şekilde tasarlandı.</p>
+            <div class="premium-divider"></div>
+          </div>
+        </div>
+
+        <div class="stats-grid" style="margin-bottom:18px;">
+          <article class="stat-card reveal"><div class="mini-title">Google Puanı</div><strong style="font-size:2rem">4,6 / 5</strong><p>Salon deneyimini yansıtan kullanıcı memnuniyeti</p></article>
+          <article class="stat-card reveal delay-1"><div class="mini-title">Yorum Sayısı</div><strong style="font-size:2rem">27</strong><p>Görünürlüğü destekleyen güçlü sosyal kanıt</p></article>
+          <article class="stat-card reveal delay-2"><div class="mini-title">Kategori</div><strong style="font-size:2rem">Beauty</strong><p>Bakım ve güzellik odağında geniş hizmet skalası</p></article>
+          <article class="stat-card reveal delay-3"><div class="mini-title">Konum</div><strong style="font-size:2rem">Sancaktepe</strong><p>İstanbul içinde kolay ulaşılabilir merkezi lokasyon</p></article>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div class="review-top">
+              <h3>Zarif ve temiz sonuç</h3>
+              <div class="stars-line">★★★★★</div>
+            </div>
+            <p>Kaş ve kirpik uygulamalarında doğal ama etkili bir görünüm isteyenler için güven veren bir salon hissi oluşturacak şekilde tasarlandı.</p>
+          </article>
+          <article class="review-card reveal delay-1">
+            <div class="review-top">
+              <h3>Profesyonel yaklaşım</h3>
+              <div class="stars-line">★★★★★</div>
+            </div>
+            <p>Site dili salonun premium ve düzenli hizmet anlayışını öne çıkarmak için net, sakin ve yüksek algılı bir tonda kurgulandı.</p>
+          </article>
+          <article class="review-card reveal delay-2">
+            <div class="review-top">
+              <h3>Modern bakım deneyimi</h3>
+              <div class="stars-line">★★★★★</div>
+            </div>
+            <p>Cilt bakımı, epilasyon ve kişisel bakım hizmetlerini tek çatı altında güçlü biçimde gösteren dönüşüm odaklı bir sunum.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cta-panel reveal">
+          <span class="section-tag">Randevu ve Bilgi</span>
+          <h3>Güzellik rutinini sıradan bırakma<br><span class="gradient-text">premium bir deneyime geç</span></h3>
+          <p>Uygun saat ve işlem detayları için Melisa Yiğit Güzellik Salonu ile doğrudan iletişime geç. WhatsApp üzerinden hızlı dönüş alabilir, işlem öncesi bilgi isteyebilir ve sana uygun randevu planını kolayca oluşturabilirsin.</p>
+          <div class="cta-row">
+            <a class="btn primary" href="https://wa.me/905521708066?text=Merhaba%20Melisa%20Yi%C4%9Fit%20G%C3%BCzellik%20Salonu%20i%C3%A7in%20bilgi%20ve%20randevu%20almak%20istiyorum" target="_blank" rel="noopener">WhatsApp ile Yaz</a>
+            <a class="btn secondary" href="tel:+905521708066">Hemen Ara</a>
+            <a class="btn secondary" href="https://www.instagram.com/melisayigitguzelliksalonu/" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="iletisim">
+      <div class="container">
+        <div class="section-intro reveal">
+          <div>
+            <span class="section-tag">İletişim</span>
+            <h2>Randevuya giden en <span class="gradient-text">kolay yol</span></h2>
+          </div>
+          <div>
+            <p>Konum, telefon ve sosyal medya erişimi tek bölümde toplandı. Mobilde hızlı dönüşüm için çağrı ve WhatsApp odaklı yapı öne çıkarıldı.</p>
+            <div class="premium-divider"></div>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <h3>Melisa Yiğit Güzellik Salonu</h3>
+            <p>Abdurrahmangazi Mah. Atayolu Cd, İnce Sk. No:1 D:1, 34656 Sancaktepe / İstanbul</p>
+            <div class="tags" style="margin:18px 0 20px;">
+              <span class="tag">0552 170 80 66</span>
+              <span class="tag">Instagram aktif</span>
+              <span class="tag">Pazar kapalı</span>
+            </div>
+
+            <div class="feature-grid">
+              <div class="feature-card">
+                <div class="mini-title">Telefon</div>
+                <strong><a href="tel:+905521708066">0552 170 80 66</a></strong>
+                <p>Doğrudan arayarak bilgi alabilir ve uygun saat sorabilirsiniz.</p>
+              </div>
+              <div class="feature-card">
+                <div class="mini-title">Instagram</div>
+                <strong><a href="https://www.instagram.com/melisayigitguzelliksalonu/" target="_blank" rel="noopener">@melisayigitguzelliksalonu</a></strong>
+                <p>Yeni çalışmalar ve paylaşımlar için salon hesabını ziyaret edin.</p>
+              </div>
+              <div class="feature-card">
+                <div class="mini-title">Çalışma Günleri</div>
+                <strong>Pzt - Cmt 09:30 - 19:30</strong>
+                <p>Salı, Çarşamba, Perşembe, Cuma, Cumartesi ve Pazartesi açık</p>
+              </div>
+              <div class="feature-card">
+                <div class="mini-title">Pazar</div>
+                <strong>Kapalı</strong>
+                <p>Yoğunluk durumuna göre çalışma saatleri farklı olabilir.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-wrap reveal delay-1">
+            <iframe title="Melisa Yiğit Güzellik Salonu Harita" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Abdurrahmangazi%20Mah.%20Atayolu%20Cd%20%C4%B0nce%20Sk.%20No%3A1%20D%3A1%2034656%20Sancaktepe%20%C4%B0stanbul&z=15&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-intro reveal">
+          <div>
+            <span class="section-tag">Sık Sorulan Sorular</span>
+            <h2>Karar vermeyi kolaylaştıran <span class="gradient-text">net cevaplar</span></h2>
+          </div>
+          <div>
+            <p>Randevu öncesi en çok merak edilen başlıklar kullanıcıyı aksiyona götürecek şekilde sade ve satış odaklı hazırlanmıştır.</p>
+            <div class="premium-divider"></div>
+          </div>
+        </div>
+
+        <div class="faq-grid">
+          <details class="faq-item reveal" open>
+            <summary>Randevu nasıl oluşturabilirim <span>+</span></summary>
+            <p>En hızlı yöntem WhatsApp üzerinden yazmak ya da doğrudan aramaktır. İşlem türünü yazarak kısa sürede yönlendirme alabilirsiniz.</p>
+          </details>
+          <details class="faq-item reveal delay-1">
+            <summary>Hangi hizmetler öne çıkıyor <span>+</span></summary>
+            <p>Kaş laminasyonu, kaş şekillendirme, kirpik lifting, lazer epilasyon, iğneli epilasyon, hydrafacial ve cilt bakımı öne çıkan başlıklardır.</p>
+          </details>
+          <details class="faq-item reveal delay-2">
+            <summary>Pazar günü açık mı <span>+</span></summary>
+            <p>Hayır. Paylaşılan mevcut bilgiye göre pazar günü kapalıdır. Diğer günlerde salon 09:30 ile 19:30 arasında hizmet verir.</p>
+          </details>
+          <details class="faq-item reveal delay-3">
+            <summary>Salon nerede bulunuyor <span>+</span></summary>
+            <p>Abdurrahmangazi Mahallesi Atayolu Caddesi İnce Sokak No:1 D:1 adresinde, Sancaktepe İstanbul konumundadır.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-copy">
+        <a href="#anasayfa" class="brand" style="margin-bottom:18px;">
+          <strong>Melisa</strong>
+          <span>Yiğit Güzellik</span>
+        </a>
+        <p>Modern bakım teknikleri, zarif görünüm ve premium sunum hissini tek yerde buluşturan Sancaktepe güzellik salonu deneyimi.</p>
+        <div class="socials">
+          <a href="https://www.instagram.com/melisayigitguzelliksalonu/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://wa.me/905521708066?text=Merhaba%20Melisa%20Yi%C4%9Fit%20G%C3%BCzellik%20Salonu%20i%C3%A7in%20bilgi%20almak%20istiyorum" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="tel:+905521708066">Ara</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="mini-title">İletişim</div>
+        <p><a href="tel:+905521708066">0552 170 80 66</a></p>
+        <p><a href="https://www.instagram.com/melisayigitguzelliksalonu/" target="_blank" rel="noopener">@melisayigitguzelliksalonu</a></p>
+        <p>Abdurrahmangazi Mah. Atayolu Cd, İnce Sk. No:1 D:1, Sancaktepe / İstanbul</p>
+      </div>
+
+      <div>
+        <div class="mini-title">Çalışma Saatleri</div>
+        <p>Pazartesi 09:30 – 19:30</p>
+        <p>Salı 09:30 – 19:30</p>
+        <p>Çarşamba 09:30 – 19:30</p>
+        <p>Perşembe 09:30 – 19:30</p>
+        <p>Cuma 09:30 – 19:30</p>
+        <p>Cumartesi 09:30 – 19:30</p>
+        <p>Pazar Kapalı</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-actions">
+    <a class="floating-btn" href="https://wa.me/905521708066?text=Merhaba%20randevu%20almak%20istiyorum" target="_blank" rel="noopener" aria-label="WhatsApp ile yaz">
+      <svg viewBox="0 0 24 24"><path d="M20 11.5c0 4.6-3.8 8.3-8.5 8.3-1.4 0-2.8-.3-4-.9L3 20l1.2-4.2c-.8-1.3-1.2-2.8-1.2-4.3C3 6.9 6.8 3.2 11.5 3.2S20 6.9 20 11.5z"/><path d="M8.1 8.8c.2-.5.4-.5.6-.5h.5c.2 0 .5 0 .7.5.2.5.7 1.7.8 1.8.1.1.1.3 0 .5-.1.2-.2.4-.4.6-.2.2-.3.4-.4.5-.1.2-.2.4 0 .7.2.3.8 1.3 1.8 2 .3.2.6.3.8.1.2-.2.5-.6.7-.8.2-.2.4-.2.7-.1.3.1 1.7.8 2 .9.3.1.5.2.6.3.1.1.1.8-.2 1.5-.3.7-1.7 1.4-2.4 1.5-.6.1-1.3.2-3.8-.8-3-1.2-4.9-4.3-5-4.5-.1-.2-1.2-1.6-1.2-3 0-1.4.7-2.1 1-2.3z"/></svg>
+    </a>
+    <a class="floating-btn" href="#anasayfa" aria-label="Yukarı dön">
+      <svg viewBox="0 0 24 24"><path d="M12 19V5"/><path d="M6 11l6-6 6 6"/></svg>
+    </a>
+  </div>
+
+  <script>
+    const header = document.getElementById('siteHeader');
+    const navWrap = document.getElementById('navWrap');
+    const menuBtn = document.getElementById('menuBtn');
+    const progressBar = document.getElementById('progressBar');
+    let lastScroll = window.scrollY;
+
+    menuBtn?.addEventListener('click', () => {
+      navWrap.classList.toggle('mobile-open');
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => navWrap.classList.remove('mobile-open'));
+    });
+
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY;
+      header.classList.toggle('scrolled', y > 20);
+      if (window.innerWidth > 900) {
+        if (y > lastScroll && y > 160) header.classList.add('hide');
+        else header.classList.remove('hide');
+      }
+      lastScroll = y;
+
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      const p = h > 0 ? (y / h) * 100 : 0;
+      progressBar.style.width = p + '%';
+    }, { passive: true });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: .14 });
+
+    document.querySelectorAll('.reveal').forEach(el => {
+      if (!el.classList.contains('visible')) observer.observe(el);
+    });
+
+    const sections = [...document.querySelectorAll('main section[id]')];
+    const navLinks = [...document.querySelectorAll('.nav-links a')];
+    const setActive = () => {
+      let current = sections[0]?.id || 'anasayfa';
+      const scrollY = window.scrollY + 140;
+      sections.forEach(section => {
+        if (scrollY >= section.offsetTop) current = section.id;
+      });
+      navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + current));
+    };
+    window.addEventListener('scroll', setActive, { passive: true });
+    setActive();
+
+    const portraitCard = document.getElementById('portraitCard');
+    const heroParallax = document.getElementById('heroParallax');
+    if (portraitCard && heroParallax && window.innerWidth > 900) {
+      heroParallax.addEventListener('mousemove', (e) => {
+        const rect = heroParallax.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        portraitCard.style.transform = `rotateX(${(-y * 8).toFixed(2)}deg) rotateY(${(x * 10).toFixed(2)}deg) translateY(-4px)`;
+      });
+      heroParallax.addEventListener('mouseleave', () => {
+        portraitCard.style.transform = 'rotateX(0deg) rotateY(0deg) translateY(0)';
+      });
+    }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "Melisa Yiğit Güzellik Salonu",
+    "telephone": "+90 552 170 80 66",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Abdurrahmangazi Mah. Atayolu Cd, İnce Sk. No:1 D:1",
+      "addressLocality": "Sancaktepe",
+      "addressRegion": "İstanbul",
+      "postalCode": "34656",
+      "addressCountry": "TR"
+    },
+    "sameAs": ["https://www.instagram.com/melisayigitguzelliksalonu/"],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.6",
+      "reviewCount": "27"
+    },
+    "openingHours": [
+      "Mo 09:30-19:30",
+      "Tu 09:30-19:30",
+      "We 09:30-19:30",
+      "Th 09:30-19:30",
+      "Fr 09:30-19:30",
+      "Sa 09:30-19:30"
+    ]
+  }
+  </script>
+</body>
+</html>
